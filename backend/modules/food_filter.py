@@ -23,7 +23,9 @@ def food_filter(diet_type, category, allergy, budget):
     if allergy and allergy.lower() != "none":
         df = df[~df["allergens"].str.contains(allergy.lower(), na=False)]
 
-    # Filter by budget (each food max 40% of daily budget)
-    df = df[df["price_inr"] <= budget * 0.4]
+    
+   
+    # Fixed - more relaxed filter
+    df = df[df["price_inr"] <= max(budget * 0.4, 20)]
 
     return df

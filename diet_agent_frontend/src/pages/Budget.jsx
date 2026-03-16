@@ -1,4 +1,36 @@
-export default function Budget({ user, onChange }) {
+import axios from "axios";
+
+export default function Budget({ user, onChange, onSubmit }) {
+  const handleGenerate = async () => {
+    try {
+      const payload = {
+        name:     user.name,
+        age:      parseInt(user.age),
+        gender:   user.gender,
+        weight:   parseFloat(user.weight),
+        height:   parseFloat(user.height),
+        activity: user.activity,
+        goal:     user.goal,
+        diet:     user.diet,
+        allergy:  user.allergy,
+        category: user.category,
+        budget:   parseInt(user.budget)
+      };
+
+      console.log("Sending:", payload);
+
+      const BASE = import.meta.env.VITE_API_URL || "http://localhost:8001";
+      const res = await axios.post(`${BASE}/generate-plan`, payload);
+
+      console.log("Response:", res.data);
+      onSubmit(res.data);
+
+    } catch (err) {
+      console.error("Error:", err);
+      alert("Error: " + (err.response?.data?.detail || err.message));
+    }
+  };
+
   return (
     <div className="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
       <h2 className="text-2xl font-bold mb-4">Step 4: Budget</h2>
@@ -25,7 +57,10 @@ export default function Budget({ user, onChange }) {
         ))}
       </div>
 
-      <button className="bg-green-500 text-white px-6 py-2 rounded hover:bg-green-600">
+      <button
+        onClick={handleGenerate}
+        className="bg-green-500 text-white px-6 py-2 rounded hover:bg-green-600 w-full font-bold text-lg"
+      >
         Generate Plan
       </button>
     </div>
