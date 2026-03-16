@@ -1,0 +1,79 @@
+id,name,meal_type,calories,protein,carbs,fat,fiber,price_inr,diet_type,living_type,allergens
+1,Hot tea (Garam Chai),breakfast,16.1,0.4,2.6,0.5,0.0,10,veg,both,none
+2,Instant coffee,breakfast,23.2,0.6,3.6,0.8,0.0,10,veg,both,none
+3,Poha,breakfast,294.5,6.1,35.0,14.1,3.7,35,veg,both,none
+4,Vegetable poha,breakfast,180.5,4.9,21.5,8.1,3.8,20,veg,both,none
+5,Idli,breakfast,137.5,4.6,28.2,0.3,2.3,15,veg,both,none
+6,Masala dosa,breakfast,164.6,3.3,19.6,7.8,2.5,20,veg,both,none
+7,Semolina dosa (Suji/Rava dosa),breakfast,227.0,7.3,32.8,7.1,4.0,25,veg,both,none
+8,Uttapam,breakfast,256.0,6.2,36.3,9.0,4.4,30,veg,both,none
+9,Semolina upma (Suji/Rava upma),breakfast,147.9,3.3,16.3,7.5,3.2,20,veg,both,gluten
+10,Oatmeal Porridge,breakfast,72.8,2.6,8.8,3.2,0.4,10,veg,both,none
+11,Cornflakes with milk,breakfast,117.3,3.6,15.0,5.1,0.8,15,veg,both,dairy
+12,Boiled egg (Ubla anda),breakfast,45.4,4.4,0.1,3.0,0.1,10,non-veg,both,none
+13,Scrambled egg (Ande ki bhurji),breakfast,156.0,10.3,1.4,12.2,0.2,35,non-veg,both,none
+14,Plain omelette/omlet,breakfast,272.4,9.7,0.6,25.7,0.1,35,veg,both,none
+15,Besan chilla/cheela (moong dal),breakfast,154.9,7.0,19.4,5.1,4.2,15,vegan,both,gluten
+16,Paneer stuffed cheela/chilla,breakfast,205.2,11.4,19.2,8.9,4.0,25,veg,both,"dairy,gluten"
+17,Cracked wheat porridge (Meetha daliya),breakfast,81.6,2.6,8.9,4.1,0.6,10,veg,both,gluten
+18,Semolina porridge (Suji/Rava daliya),breakfast,100.9,3.8,12.4,4.1,0.7,10,veg,both,gluten
+19,Chapati/Roti,dinner,202.3,5.9,35.6,3.6,6.3,25,veg,both,gluten
+20,Plain parantha/paratha,breakfast,298.3,5.1,30.7,16.9,5.4,35,veg,both,gluten
+21,Potato parantha/paratha (Aloo ka parantha/paratha),breakfast,205.0,3.7,23.9,10.2,4.2,25,veg,both,gluten
+22,Dal parantha/paratha,breakfast,268.2,6.8,30.0,13.0,6.5,30,veg,both,gluten
+23,Paneer parantha/paratha,breakfast,263.0,8.0,24.3,14.6,4.0,30,veg,both,"dairy,gluten"
+24,Boiled rice (Uble chawal),lunch,117.2,2.6,25.7,0.2,1.2,15,veg,both,none
+25,Plain pulao,lunch,140.2,2.3,21.8,4.6,1.7,15,vegan,both,none
+26,Mixed vegetable pulao,lunch,113.0,2.7,17.5,3.3,2.7,10,vegan,both,none
+27,Vegetable biryani/biriyani,lunch,174.6,3.2,18.6,9.5,3.3,20,vegan,both,none
+28,Mutton biryani/biriyani,lunch,190.8,7.4,22.5,7.7,2.4,40,non-veg,home,none
+29,Lemon rice,lunch,176.3,4.3,21.6,7.9,2.5,20,vegan,both,none
+30,Curd rice,lunch,195.7,5.8,32.9,4.3,2.1,25,veg,both,dairy
+31,Dal tadka (Washed moong dal),dinner,50.0,2.7,5.9,1.7,1.2,10,vegan,both,none
+32,Dal makhani,dinner,74.0,3.3,8.0,3.1,2.3,10,vegan,both,none
+33,Sambar,lunch,96.9,3.4,10.6,4.4,3.5,10,vegan,both,none
+34,Rajma curry (Kidney bean curry),lunch,143.7,6.0,16.4,5.8,5.8,15,vegan,both,none
+35,Chickpeas curry (Safed channa curry),lunch,163.4,6.1,20.0,6.8,4.7,20,vegan,both,none
+36,Black channa curry,lunch,140.7,5.7,14.1,6.6,8.0,15,vegan,both,none
+37,Soyabean curry,lunch,163.3,10.4,6.8,10.2,7.3,20,vegan,both,none
+38,Potato cauliflower (Aloo gobhi),dinner,106.2,1.9,6.0,8.1,3.0,10,vegan,both,none
+39,Pea potato curry (Aloo matar),dinner,100.9,3.5,9.7,5.1,3.6,10,vegan,both,none
+40,Spinach paneer (Palak paneer),dinner,77.7,4.0,4.4,4.8,1.9,10,veg,both,dairy
+41,Pea paneer curry (Matar paneer),lunch,134.8,6.6,9.3,7.8,3.3,15,veg,both,dairy
+42,Paneer butter masala (Paneer in butter sauce),lunch,145.6,7.0,9.7,8.8,1.5,15,veg,both,dairy
+43,Chicken curry,lunch,129.2,11.8,3.4,7.6,1.4,30,non-veg,both,none
+44,Butter chicken,lunch,137.0,10.9,3.7,8.7,1.3,30,non-veg,both,dairy
+45,Tandoori chicken,lunch,145.2,16.3,2.3,7.9,0.5,30,non-veg,both,none
+46,Chicken korma,lunch,148.0,9.8,5.4,9.7,1.8,30,non-veg,both,"dairy,nuts"
+47,Mutton korma,lunch,115.6,7.1,2.5,8.5,0.8,25,non-veg,home,"dairy,nuts"
+48,Fish curry,lunch,111.1,8.8,3.8,6.7,1.9,25,non-veg,home,none
+49,Egg curry (Anda curry),breakfast,117.5,5.4,4.0,8.8,2.1,25,non-veg,both,none
+50,Pea keema curry,lunch,133.0,8.4,6.2,8.1,3.0,30,non-veg,both,none
+51,Brinjal bhartha (Baingan ka bhartha),dinner,65.1,1.4,4.4,4.5,3.3,10,veg,both,none
+52,Sarson ka saag,lunch,87.8,3.0,5.3,5.9,3.7,10,veg,home,none
+53,Okra fry (Bhindi sabzi),dinner,110.8,1.8,4.5,9.3,3.6,15,veg,both,none
+54,Pav bhaji,lunch,96.5,2.7,12.0,4.3,2.0,10,vegan,both,none
+55,Dhokla,snacks,216.5,13.4,30.7,5.3,5.0,20,veg,both,none
+56,Naan,lunch,286.4,8.0,51.8,5.0,1.9,35,veg,both,gluten
+57,Potato samosa (Aloo ka samosa),snacks,577.4,1.7,9.2,59.2,1.2,50,veg,both,gluten
+58,Potato pakora (Aloo pakoda),snacks,677.2,1.9,6.0,71.8,1.0,55,veg,both,gluten
+59,Vegetable cutlet,snacks,665.4,1.2,4.7,71.3,0.9,55,veg,both,gluten
+60,Banana milkshake,snacks,65.3,1.8,9.2,2.4,0.3,10,veg,both,dairy
+61,Mango milkshake,snacks,56.9,1.7,7.2,2.4,0.3,10,veg,both,dairy
+62,Sweet Lassi,snacks,35.7,1.3,6.5,0.7,0.0,10,veg,both,dairy
+63,Fruit salad,snacks,78.1,0.9,16.0,1.2,1.6,10,vegan,both,none
+64,Sprouted moong salad,snacks,37.8,2.3,5.5,0.7,1.0,10,vegan,both,none
+65,Roasted chana (Sprouted moong dal chat),snacks,32.5,1.4,6.0,0.3,1.4,10,vegan,both,none
+66,Cucumber raita,snacks,59.1,4.0,6.4,2.1,0.9,10,veg,both,dairy
+67,Tomato onion raita,snacks,59.0,3.7,7.1,1.8,1.0,10,veg,both,dairy
+68,Kulfi,snacks,98.4,3.2,11.3,4.7,0.1,10,veg,home,dairy
+69,Rice kheer,snacks,75.0,2.3,10.0,3.0,0.2,10,veg,both,dairy
+70,Carrot halwa (Gajar ka halwa),snacks,172.6,3.1,18.5,9.7,2.6,15,veg,home,dairy
+71,Gulab Jamun,snacks,586.1,2.0,26.1,53.2,0.1,50,veg,home,none
+72,Khichdi (Plain),dinner,57.0,1.7,10.0,1.0,0.8,10,vegan,both,none
+73,Vegetable khichdi,dinner,143.2,5.6,19.6,4.5,2.4,15,vegan,both,none
+74,Moong dal,dinner,43.7,2.2,4.9,1.6,1.1,10,vegan,both,none
+75,Soya chunks curry,lunch,163.3,10.4,6.8,10.2,7.3,20,veg,both,none
+76,Methi thepla,breakfast,346.2,9.0,41.3,16.0,7.6,40,veg,both,gluten
+77,Peanut brittle (chikki),snacks,320.5,6.9,47.5,11.1,2.6,25,veg,both,nuts
+78,Coconut water,snacks,45.0,1.7,9.0,0.5,2.6,20,vegan,both,none
